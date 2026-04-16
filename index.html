@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TR Ciberseguretat Financera</title>
+
+<style>
+:root{
+  
+  --bg:#f1f5f9;
+  --card:#ffffff;
+  --text:#0f172a;
+  --primary:#2563eb;
+  --secondary:#1e293b;
+  --accent:#3b82f6;
+}
+
+body.dark{
+  --bg:#020617;
+  --card:#0f172a;
+  --text:#e2e8f0;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Inter','Segoe UI',Arial;
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+.banner-portada{
+  height:420px;
+  background:linear-gradient(135deg,#1e3a8a,#2563eb);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.banner-overlay{
+  color:white;
+  padding:2rem;
+}
+
+nav{
+  
+  position:sticky;
+  top:0;
+  background:var(--secondary);
+  padding:1rem;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:.8rem;
+}
+
+nav a{
+  
+  color:white;
+  padding:.5rem .9rem;
+  border-radius:999px;
+  text-decoration:none;
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+nav a:hover{
+
+  background:var(--primary);
+}
+
+section{
+  
+  max-width:1100px;
+  margin:2rem auto;
+  background:var(--card);
+  padding:2rem;
+  border-radius:16px;
+}
+
+.bloc{
+  border:1px solid;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+  margin:1rem 0;
+  padding:1rem;
+  border-left:4px solid var(--primary);
+  background:#00000005;
+}
+
+.pagina{display:none;}
+.pagina.activa{display:block;}
+
+footer{
+  text-align:center;
+  padding:2rem;
+}
+</style>
+</head>
+
+<body>
+
+<button onclick="document.body.classList.toggle('dark')" 
+style="border:3px solid;
+  border-radius:1px;
+  box-shadow:0 6px 18px rgba(,0,0,0.06);position:fixed;top:15px;right:15px;color:blue">🌙</button>
+
+<header>
+  <div class="banner-portada">
+    <div class="banner-overlay">
+      <h1>QUINA ÉS LA REPERCUSSIÓ DE LA CIBERSEGURETAT AL MÓN FINANCER?
+</h1>
+      <p>Curs: 2n Batxillerat PRO </p><br><p>  Alumne: Daniel Alejandro Triviño Lara
+
+</p>  <p> Tutor:Elio Di Fabrizio</p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a onclick="mostrarPagina('introduccio')">Introducció</a>
+  <a onclick="mostrarPagina('objectiu')">Objectiu</a>
+  <a onclick="mostrarPagina('Marc Teòric')">Marc Teòric</a>
+   <a onclick="mostrarPagina('Part Practica')">Part Practica</a>
+   <a onclick="mostrarPagina('Conclusions')">Conclusions</a>
+</nav>
+
+<!-- PÁGINA 1 -->
+<main id="pagina-introduccio" class="pagina activa">
+  <section>
+    <h2>Introducció</h2>
+    <div class="bloc">
+      <p>Avui en dia, gran part de les compres i transaccions econòmiques es fan de manera digital, ja que és una manera ràpida i còmoda, però, tot i això, gràcies al fet que la tecnologia actual ens facilita aquestes transaccions, és la raó per la qual la seguretat informàtica influeix actualment en el nostre món.
+      </p><br>Per tant, la ciberseguretat financera s’ha tornat un dels punts més crítics i importants del nostre món actual, ja que hi ha un gran percentatge de persones que fan tant compres en línia com pagaments amb targeta en el seu dia a dia, i tota aquesta informació bancària ha d’estar assegurada perquè nosaltres, com a usuaris d’aquest nou i revolucionat món financer, puguem operar amb seguretat.
+      <br><br>L’ús d’aquestes eines actualment és massiu, ja que aquestes transaccions digitals s’han tornat el mètode de pagament actual predominant i, perquè nosaltres puguem viure d’aquesta manera, hi ha un factor que fa això possible.
+      <br><br>Encara que poca gent conegui realment el que és, això és el que manté la nostra economia en peu: la ciberseguretat. La gran importància de la ciberseguretat és una cosa que la gent comuna no pot reconèixer, ja que, en el món actual en què vivim, no conscienciem les persones de la importància que té, perquè gràcies a la ciberseguretat les nostres dades digitals poden estar segures i lliures de qualsevol malversació amb les nostres dades, i això fa que la seguretat informàtica sigui essencial.
+      <br><br>Una de les principals raons per la qual jo trio parlar d’aquest tema és perquè personalment tinc un gran interès per les tecnologies actuals i la seguretat d’aquestes.
+      <br><br>Per aquesta raó, el meu objectiu principal és fer una gran recerca sobre el sistema de seguretat tecnològic de les finances, ja que l’economia d’una persona és una de les parts més fràgils per a aquesta mateixa i, a més, considero que és un tema rellevant per a tothom.
+      <br><br>Per aquesta mateixa raó, faré un estudi dels bancs i amb quins sistemes protegeixen la nostra informació. Seguidament, analitzaré els riscos i amenaces que poden patir les nostres dades. Estudiaré els fraus digitals actuals i conscienciaré la gent d’aquests, a més de donar la millor forma de prevenir-los i estudiar casos reals d’atacs cibernètics per demostrar la importància de la ciberseguretat i el seu desenvolupament.
+    </div>
+  </section>
+</main>
+
+<!-- PÁGINA 2 -->
+<main id="pagina-objectiu" class="pagina">
+  <section>
+    <h2>Objectiu</h2>
+    <div class="bloc">
+      <p>L’objectiu principal d’aquest treball és estudiar en profunditat la ciberseguretat en el sector financer, analitzant els sistemes principals i com es fan servir, a més de mostrar els diferents tipus de sistemes que hi ha i les seves pròpies variacions.
+      </p><br>Per altra part, estudiaria l’evolució de la ciberseguretat, des dels sistemes actuals fins als que hi havia abans, i demostrar el canvi que hi ha entre aquests.
+      <br><br>La finalitat de tot això és conscienciar la gent que la ciberseguretat no és un tema tan complex com sembla i fer veure a la societat que és un tema molt important que hauria de saber tothom. D’aquesta manera, podem evitar els fraus digitals i ajudar aquella gent que ja ha passat per aquests problemes a evitar-los.
+      <br><br>Per altra part, valorar fins a quin punt aquests sistemes tan desenvolupats garanteixen la seguretat de les nostres dades i transaccions digitals.
+      <br><br>Aquest anàlisi es basarà principalment en l’estudi dels bancs, ja que són la major potència financera en el món i, per tant, els que tenen els sistemes més segurs. Així podré analitzar els sistemes que utilitzen per fer navegar les nostres dades per la xarxa sense que siguin atacades i que estiguin protegides en tot moment.
+      <br><br>Per altra part, comentaré els errors passats que hi ha hagut en altres bancs, fent així una demostració de quins errors hi ha hagut en la història de la ciberseguretat financera, les conseqüències que puguin haver provocat i veure si aquests accidents han fet que la ciberseguretat s’hagi desenvolupat per ser més segura.
+      <br><br>A més, vull demostrar que no hi ha apartats “no importants” en la ciberseguretat, ja que, encara que tot pugui semblar molt segur, el mínim error pot costar grans pèrdues o falles, ja siguin errors de programa o humans.
+      <br><br>L’objectiu no és només tècnic, ja que la principal idea d’aquesta recerca és conscienciar tots els usuaris de la banca digital sobre la importància de la protecció de les seves dades i que aquesta responsabilitat no recau només en les persones que les gestionen, sinó en ells mateixos també.
+      <br><br>La conclusió d’aquest objectiu serà determinar si la ciberseguretat financera és segura o no i quins pensaments tenen els usuaris sobre la seguretat de les seves dades.
+    </div>
+  </section>
+</main>
+  
+<!-- PÁGINA 3 -->
+<main id="pagina-Marc Teòric" class="pagina">
+  <section>
+    <h2>Marc Teòric</h2>
+    <div class="bloc">
+      <p>
+<b>Com demostrar la seguretat dels bancs?</b><br><br>
+Els bancs tenen unes bases financeres molt estrictes, les quals segueixen estrictament. Les bases d'aquest mmón financer són molt àmplies; per tant, s'explica cada definició d’aquestes bases i les seves funcions.
+<br><br><b>Com protegeixen els bancs la nostra banca digital?</b><br><br> 
+<b>Tallafocs(firewall)</b><br><br>
+És un sistema de seguretat amb diferents variants, com de programari, maquinari o combinat. S’encarrega de controlar i filtrar el trànsit de la xarxa amb l’objectiu de protegir els sistemes d’accessos no autoritzats o ciberatacs.
+<br><br><b>El tallafocs funciona de la següent manera:</b><br><br>
+Analitza les dades que viatgen per la xarxa com si fossin paquets, els quals contenen informació com l’adreça IP, el port i el protocol.
+<br><br>El tallafocs analitza cada paquet segons aquestes dades i unes regles de seguretat que s’han programat prèviament. Si el paquet compleix tots els requisits, es permet; d’altra manera, el tallafocs el bloqueja.
+<br><br><b>Tipus segons l’implementacio.</b><br><br>
+
+Tallafocs de maquinari → dispositiu físic que protegeix tota una xarxa (empreses).
+<br><br>Tallafocs de programari → instal·lat en un dispositiu individual.
+<br><br>Tallafocs al núvol → protegeix sistemes i serveis en línia.
+
+<br><br>El tallafocs funciona gairebé com un guàrdia que decideix què pot entrar i què no segons les regles de seguretat implementades.
+
+<br><br><b>IDS/IPS</b>
+<br><br>La IDS i la IPS són tecnologies de seguretat avançades que s’utilitzen per monitoritzar, analitzar i protegir el trànsit de la xarxa davant de possibles atacs o comportaments maliciosos.
+
+<br><br><b>IDS (Intrusion Detection System)</b>
+<br><br>Captura i analitza el trànsit de la xarxa mitjançant paquets i SPAN, el qual copia el trànsit de la xarxa i l’envia a un altre lloc per ser analitzat, o fa comparacions amb el trànsit i bases de dades d’amenaces.
+La seva principal funció és detectar l’amenaça i alertar-la, no bloquejar-la; el que fa és registrar l’atac i notificar-lo directament a l’administrador.
+<br><br><b>Hi ha dos tipus de IDS</b>
+
+<br><br><b>NIDS:</b> Monitoritza tota la xarxa.
+<br><br><b>HIDS:</b> Monitoritza un dispositiu en concret.
+
+<br><br><b>IPS (Intrusion Prevention System)</b>
+<br><br>La seva funció és, pràcticament, funcionar com un peatge, però no només deixa passar o bloqueja, sinó que també analitza si el trànsit és segur o no i actua en conseqüència.
+El que fa directament és filtrar i bloquejar els paquets maliciosos, i no només això, ja que pot reconfigurar el seu sistema de seguretat, fent així una mena d’adaptació a cada nou paquet maliciós per poder detectar-lo més ràpidament en cas d’una altra infiltració.
+Tant la IDS com la IPS utilitzen pràcticament els mateixos mètodes de detecció, comparant el trànsit amb atacs coneguts, ja que els nous no es poden reconèixer fàcilment. El que fan és definir un comportament normal i detectar els comportaments anormals, com el trànsit inusual, encara que això pot generar més falsos positius. Per altra banda, aquests dos sistemes de seguretat segueixen les regles de l’administrador i controlen el trànsit segons les necessitats establertes.
+
+<br><br><b>Xifratge de dades</b>
+<br><br>El xifratge de dades consisteix a passar totes les dades de l’usuari a un text xifrat mitjançant un algoritme i una clau. Aquesta transformació es fa per protegir les dades de l’usuari, ja que només es pot accedir a les dades amb una clau de desxifrat adequada.
+<br><b>Com funciona:</b>
+<br><br>Algoritmes i claus:Algoritmes matemàtics complexos que utilitzen una clau secreta per transformar les dades.
+<br><br><b>Xifratge:</b>El procés d'algoritme s’aplica a les dades originals, convertint-les en una seqüència de caràcters intel·ligibles.
+<br><br><b>Desxifratge:</b> Per recuperar les dades originals cal la clau correcta per revertir el procés i convertir el text xifrat en un nou pla de text.
+<br><br><b>Encriptació</b>
+<br><br>El trànsit que fan servir els bancs perquè les nostres dades viatgin per internet són els TSL 1.2 o TSL 1.3, que és la tecnologia que protegeix la connexió entre el navegador/app i el teu banc.
+Aquestes xarxes de connexió són més utilitzades a l’hora de fer compres digitals, les quals són gestionades pel banc amb les seves tecnologies i els seus sistemes, que explicaré més endavant.
+<br><br><b>Funcions dels TSL (Que fan?)</b>
+<br><br>Els TSL eviten que alguna persona o cosa pugui llegir les teves dades en la connexió (intercepció); també s’ocupen de detectar si alguna persona intenta modificar les dades i verifiquen que estiguis connectat amb el banc vertader amb l'ús dels certificats digitals.
+<br><br><b>Tecnologies en el TSL</b>
+<br><br>Les TSL compten amb el xifratge simètric, el qual normalment és AES-256-GCM, un sistema molt resistent, el qual consisteix en un mètode de xifratge simètric.
+<br><br><b>Tecnologies principals en els TSL</b>
+<br><br>1-<b>Criptografia asimètrica</b>
+<br><br>El xifratge és el procés de transformar un text sense format llegible en un text de format no llegible per ocultar el seu contingut, que pot ser informació delicada o no autoritzada.
+El xifratge asimètric, també conegut com a criptografia de clau pública, és un dels mètodes principals, el qual funciona creant dues claus: una clau pública i una altra clau privada. Qualsevol pot fer servir una clau pública per xifrar dades, però només qui té la clau privada és capaç de desxifrar aquelles dades.
+Un dels avantatges principals d'aquest mètode és que elimina la necessitat d’un intercanvi de claus segures, el qual els experts anomenen com el principal punt d'inseguretat, ja que la clau del sistema simètric ha de viatjar; per això l'asimètrica és més segura, perquè la clau només la té el destinatari i no es passa per la xarxa.
+Un exemple seria que els bancs publiquen la seva clau pública, que la pot veure qualsevol persona, però la segona clau, que és la privada i serveix per desxifrar les dades, només la té el banc. Llavors, si tu envies un secret xifrat al banc amb aquella clau pública, només el banc el podrà veure amb la seva clau; d’aquesta manera, la clau privada mai s’envia per la xarxa i no hi ha vulnerabilitat a l’hora de l'intercanvi.
+
+<br><br><b>Com funciona el xifratge asimètric?</b>
+<br><br>El xifratge asimètric manté les dades segures, i això ho fa gràcies a dues claus:
+<br><br><b>-Clau publica:</b>Xifra les dades o verifica les firmes digitals i es pot distribuir i compartir lliurement.
+<br><br><b>-Clau privada:</b>Desxifra les dades i crea firmes digitals, però s’ha de mantenir en secret per garantir la seguretat.
+<br><br><b>Xifratge a TSL 1.3</b>
+<br><br>Es prioritza ECDHE (Elliptic Curve Diffie-Hellman Ephemeral), la qual aporta:
+<br><br><b>Més rapidesa</b>
+<br><br><b>Més seguretat</b>
+<br><br><b>Perfect Forward Secrecy(PFS)</b>
+<br><br><b>Què és ECHDE?</b>
+<br><br>És un sistema criptogràfic que permet que dues persones o sistemes generin un secret compartit a través d’un canal insegur, sense haver d'enviar la clau directament.
+<br><br><b>Com funciona?</b>
+<br><br>Funciona fent que dues parts, cadascuna amb el seu parell de claus de corba el·líptica (una privada i una pública), intercanviïn només les claus públiques. Seguidament, es combina cada part de cada clau per calcular el mateix secret compartit a partir de la corba el·líptica (sistema matemàtic). Gràcies al fet que les dues parts tenen el mateix secret, però cap observador ho pot calcular, aquest secret es fa servir per generar claus simètriques que permeten xifrar comunicacions segures.
+<br><br><b>Criptografia simètrica</b>
+<br><br>Quan la connexió ja és segura, totes les dades viatgen xifrades amb una clau simètrica:
+<br><br><b>TLS 1.2:</b> AES-CBC, AES-GCM, CHACHA20-POLY1305
+<br><br><b>TLS 1.3:</b> només AES-GCM i CHACHA20-POLY1305
+<br><br>La diferència entre la TSL 1.2 i la TSL 1.3 és que la 1.3 és més moderna; per tant, és més eficient i segura. De totes maneres, la TSL 1.3 encara s’està adaptant més, però la TSL 1.2 és vigent en el sistema financer, i totes dues s’arriben a utilitzar de manera combinada.
+<br><br><b>Hash i integritat</b>
+<br><br>El hash i la integritat es fan servir principalment per revisar que no hi hagi modificacions en les dades.
+Un hash és un procés que transforma una entrada (dades de qualsevol mida) en una sortida de mida fixa, normalment un conjunt de caràcters alfanumèrics. Alguns exemples de com funciona el hash podrien ser SHA-256, SHA-3 o MD5, però actualment alguns d’aquests estan obsolets per qüestions de seguretat.
+La integritat és una de les més importants; s’encarrega de revisar que les dades no hagin estat modificades o corrompudes sense autorització. En finances això és crític, ja que aquest tipus d'errors poden comportar grans pèrdues econòmiques i problemes legals. Les dades més sensibles en aquests casos són:
+
+<br><br><b>Transaccions bancàries</b>
+<br><br><b>Registres comptables</b>
+<br><br><b>Historial de crèdits</b>
+<br><br><b>Certificats Digitals</b>
+<br><br>Un certificat digital (X.509) és un fitxer electrònic que es dedica a identificar de manera segura una persona, dispositiu o servei en una xarxa. Es basa en criptografia de clau pública i garanteix l'autenticitat, la integritat i la confidencialitat.
+<br><br><b>Components d’un certificat</b>
+<br><br>1-<b>Versió:</b>La versió actual és el format X.509 (1, 2 i 3). Normalment s’utilitza la versió 3.
+<br><br>2-<b>Número de sèrie:</b>Identificador únic del certificat.
+<br><br>3-<b>Algorisme de la signatura:</b>Algorisme usat per la CA per signar el certificat.
+<br><br>4-<b>Emissor:</b>Entitat que emet el certificat (normalment una CA de confiança).
+<br><br>5-<b>Període de validesa:</b>Data d'inici i data de caducitat.
+<br><br>6-<b>Subjecte:</b>Entitat identificada pel certificat (usuari, servidor, dispositiu…).
+<br><br>7-<b>Clau publica:</b>Clau pública del subjecte que s’utilitzarà per xifrar o verificar signatures.
+<br><br>8-<b>Extensions (opcional):</b>Informació addicional.
+<br><br><b>Funcions Principals</b>
+<br><br>Els certificats X.509 tenen 3 usos principals:
+<br><br>1-<b>Autenticació:</b>Confirmen que un servidor o usuari és qui diu ser.
+<br><br>2-<b>Xifrat:</b>Permeten establir canals xifrats.
+<br><br>3-<b>Signatura digital:</b>Garantir que un document o missatge no ha estat alterat.
+<br><br>Els certificats digitals (X.509) poden ser emmagatzemats de diverses maneres amb els formats següents:
+
+<br><br><b>-DER (Distinguished Encoding Rules):</b> Binari.
+<br><br><b>-PEM (Privacy Enhanced Mail)</b> 
+<br><br><b>-PKCS#12 / PFX:</b> Conté el certificat i la clau privada encriptada.
+<br><br><b>Què és el AES-256-GCM?</b>
+<br><br>L’AES-256-GCM és un algoritme de xifratge simètric, el qual està compost per 256 bits, cosa que el fa un xifratge molt complicat de trencar i pràcticament irrompible amb la tecnologia actual; per això mateix és el xifratge usat als llocs més segurs.
+<br><br><b>GCM que significa?</b>
+<br><br>És el mode d'operació, ja que l’AES com a tal només és com el “motor” del xifratge; per això existeix com a mode d’operació, el qual ofereix dos avantatges enormes:
+<br><br><b>AEAD (xifratge + autentificació)</b>
+<br><br>Aquest mètode atorga confidencialitat i integritat, que en altres paraules bàsicament seria que ningú pot llegir ni canviar les dades. Això també ofereix velocitat i eficiència, el qual és necessari per a les grans connexions bancàries, i segueix el protocol de com haurien de ser:
+<br><br><b>Segures</b>
+<br><br><b>Instantànie</b>
+<br><br><b>Amb baixa latència</b> 
+<br><br><b>Per quin motiu s’anomena mètode de xifratge simètric?</b>
+<br><br>El motiu és que el navegador i el servidor fan servir la mateixa clau tant per xifrar com per desxifrar les dades, a diferència de l'asimètric, el qual consisteix en una clau pública i una altra privada; per tant, el simètric és més eficient per transmetre dades.
+<br><br>fotos
+<br><br><b>Continuïtat de negoci i resiliència de la ciberseguretat bancària</b>
+<br><br>La continuïtat del negoci consisteix a mantenir les seves operacions crítiques en funcionament fins i tot davant d’incidents de seguretat cibernètica; la resiliència, per la seva banda, és la capacitat de recuperar-se ràpidament després d’un atac o interrupció. En el sector bancari, aquests conceptes són fonamentals, ja que depenen molt dels sistemes digitals i de les transaccions en temps real.
+<br><br><b>Riscos que afecten la seguretat bancaria</b>
+<br><br>Els bancs s’enfronten a múltiples amenaces cibernètiques que poden interrompre les seves operacions:
+<br><br>Ransomware: Bloqueja sistemes essencials fins que es paga un rescat.
+
+<br><br>Denegació de servei: Saturen els servidors i impedeixen l’accés als serveis en línia.
+
+<br><br>Errors interns o falles de programari:La manca d’actualitzacions o els sistemes obsolets poden causar interrupcions.
+
+<br><br>Atacs o infraestructures crítiques: Sistemes de pagament, caixers automàtics o aplicacions mòbils poden quedar inoperatius.
+<br><br><b>Estratègies per assegurar la seguretat dels bancs</b>
+<br><br>Per minimitzar els riscos, els bancs implementen mesures de ciberseguretat orientades a la continuïtat:
+Plans de contingència i recuperació davant desastres (Disaster Recovery Plan, DRP): Protocols que asseguren la restauració de dades i sistemes en el menor temps possible.
+Redundància de sistemes: Duplicació de servidors i bases de dades crítiques en diferents ubicacions geogràfiques per evitar la pèrdua d’informació.
+Còpies de seguretat periòdiques i segures:Backups xifrats per garantir la disponibilitat de dades fins i tot després d’un atac.
+
+
+<br><br><b>Simulacres de resposta:</b>Exercicis de simulació d’incidents que preparen el personal i avaluen l’efectivitat dels protocols d’emergència.
+<br><br>Impacte de la manca de l’interrupcio del serveis dels bancs
+<br><br>La interrupció dels serveis bancaris pot generar conseqüències greus:
+<br><br>Pèrdua de confiança del client i fugida d’usuaris.
+<br><br>Pèrdues econòmiques directes per transaccions fallides i fraus.
+<br><br>Multes regulatòries si s'incompleixen normatives de disponibilitat dels serveis.
+<br><br><b>Innovació i confiança digital en la ciberseguretat bancària</b>
+<br><br>La transformació digital ha canviat la manera com els clients interactuen amb els serveis bancaris. Els usuaris ja no depenen només de les oficines físiques; la banca en línia, les aplicacions mòbils i els pagaments digitals s’han convertit en elements essencials del servei bancari.
+<br><br><b>Ciberseguretat com a facilitador de la innovació</b>
+<br><br>La implementació de mesures de seguretat permet al banc introduir nous serveis digitals amb menor risc: aplicacions mòbils avançades, banca oberta (open banking), pagaments instantanis i serveis d’inversió en línia.
+<br><br>Les tecnologies com l’autenticació biomètrica, l’anàlisi d’intel·ligència artificial per a la detecció de fraus i la criptografia avançada garanteixen que la innovació no comprometi la seguretat.
+La seguretat proactiva fomenta la confiança dels clients per adoptar noves tecnologies financeres sense por als riscos cibernètics.
+<br><br><b>Normatives i regulacio de la ciberseguretat financiera</b>
+<br><br>La ciberseguretat dins del sectoir financier no depen unicament de la tecnologia , sino tambe d’un conjut de normatives i lleis que obligen als banc i a les entitats financieres a protegir les dades dels clients i garantir la seguretat dels procesos digitals.
+Aquestes normatives estan imposades estrictemt per evitar frauds, filtracions de dades i interrupcions de serveis.
+<br><br><b>RGPD (Reglament General de Protecció de Dades)</b>
+<br><br>És una normativa que regula com s’han de tractar les dades personals de les persones, ja que les empreses emmagatzemen i gestionen aquesta informació, tant de clients com de treballadors, i aquesta ha de ser tractada correctament.
+L’objectiu de la normativa és salvaguardar la informació en línia de les persones. A més, és una obligació per a les empreses complir aquesta normativa, ja que el seu incompliment pot afectar greument la seua reputació.
+En l’àmbit financer, aquesta norma afecta especialment les entitats financeres, ja que són les responsables de custodiar tota la informació econòmica dels clients, la qual ha d’estar completament protegida davant de qualsevol possible atac cibernètic o infecció per malware. Una bretxa de seguretat pot suposar una gran pèrdua econòmica tant per a l’empresa com per als clients i, a més, comportaria una penalització legal per a l’entitat.
+L’incompliment d’aquesta norma pot comportar greus conseqüències per a l’empresa, així com compensacions per a les persones perjudicades. Les sancions econòmiques depenen del nivell de gravetat: en un primer nivell, poden arribar aproximadament als 10 milions d’euros o al 2 % de la facturació anual mundial; en un segon nivell, la penalització pot ascendir als 20 milions d’euros o al 4 % de la facturació mundial. En ambdós casos, s’aplicarà sempre l’import més elevat.
+Pel que fa als clients, l’empresa hauria d’oferir una compensació econòmica en cas que la seua informació haja sigut compromesa. D’altra banda, l’empresa també pot ser obligada a modificar els seus sistemes informàtics i a revisar les seues polítiques de privacitat i consentiment.
+<br><br><b>PSD2 (Directiva de serveis de pagament 2)</b>
+<br><br>La normativa PSD2 es dedica a regular els serveis de pagament, com ara les transferències, els pagaments de domiciliacions o els pagaments amb targeta, realitzats a Europa. Aquesta normativa té com a objectiu impulsar la competència, la transparència i la innovació dels sistemes de pagament dins del sector financer.
+També permet que terceres empreses intervinguin en el procés de pagament (TPPs), gràcies al sistema conegut com a open banking, que facilita la participació de tercers de la manera més segura possible mitjançant les interfícies de programació d’aplicacions obertes (API). Aquestes constitueixen una via d’intercanvi d’informació ràpida i segura.
+Tot això és el que ens permet fer pagaments en línia de manera segura, i aquesta normativa regula la transferència de la nostra informació en el moment de realitzar els pagaments, ja que la informació que s’intercanvia és molt valuosa i sempre es comparteix amb l’autorització prèvia del client.
+Aquesta norma, conjuntament amb l’open banking, fa que la nostra ciberseguretat financera sigui més segura, ja que totes les dades s’emmagatzemen en un mateix lloc,el teu banc.
+<br><br><b>NIS2</b>
+<br><br>La normativa NIS2 està dedicada a garantir que les empreses que emmagatzemen les nostres dades augmentin la seva ciberseguretat. Estableix que cada empresa ha de disposar de les mesures preventives necessàries i d’un alt nivell de seguretat per poder mantenir tota la nostra informació controlada i protegida.
+D’aquesta manera, la normativa impulsa l’evolució de la ciberseguretat, ja que és una regulació bastant estricta pel que fa a les mesures de seguretat que imposa. A més, estableix un sistema preventiu per a les empreses, de manera que, en cas de patir algun ciberatac, hauran de notificar a les autoritats competents qualsevol incident greu que comprometi la integritat i la confidencialitat del seu sistema de dades.
+En resum, l’objectiu d’aquesta normativa és implementar un codi estricte per a les empreses i els organismes públics amb la finalitat d’actualitzar la ciberseguretat i crear una cultura de prevenció i coordinació ràpida davant de possibles amenaces més complexes en el futur.
+<br><br><b>Els riscos de la ciberseguretat en les finances i com evitar-los</b>
+<br><br><b>Tipus d’accidents:</b>
+<br><br><b>Jailbreaking - Rooting:</b>És l’opció o el procés de treure les restriccions que té un sistema operatiu per fer-lo més personalitzable.
+<br><br><b>Com prevenir-lo</b>
+L’opció més segura és deixar sempre els dispositius com són si no ets expert en el sistema, ja que això comporta menys seguretat per al teu dispositiu i, d’aquesta manera, la teva informació és més vulnerable; per tant, és més complicat protegir les teves dades financeres.
+<br><br><b>Spyware:</b>Un spyware és un tipus de virus que s’infiltra al teu dispositiu i pot veure tota la informació que hi ha (apps, comptes, arxius, etc.), i això inclou totes les teves dades bancàries en cas que tinguis l’app i la informació del banc al dispositiu, donant-li la possibilitat d’extreure aquestes dades en qualsevol moment i deixant completament vulnerable la teva banca digital.
+<br><br><b>Com prevenir-lo</b>
+La millor opció és no entrar en cap lloc ni enllaç sospitós, i també evitar qualsevol contacte amb coses com apps, enllaços, etc., que no siguin de fonts fiables, les quals, en el cas de les webs, tenen un tipus de certificat que es troba situat a la cantonada superior esquerra amb un cadenat. Pel que fa a les apps, només hauries d’utilitzar les que puguis instal·lar des de l’instal·lador predeterminat del dispositiu. I, no menys important, mantenir el dispositiu sempre actualitzat.
+<br><br><b>Phishing:</b>Consisteix en una entitat o persona que es fa passar per una persona, empresa o banc de confiança per enganyar-te i aconseguir les teves dades personals. Una de les aplicacions més comunes és rebre un SMS o correu electrònic amb un enllaç fals que et dirigeix a una pàgina amb l’estructura de la real, fent així una imitació en la qual et demanen introduir totes les teves dades, i així els ciberdelinqüents ataquen.
+<br><br><b>Com prevenir-lo</b>
+Sempre que sigui possible, cal gestionar els problemes financers a les oficines del teu banc i, en cas que la tramitació hagi de ser en línia, assegurar-se sempre que la pàgina és oficial i que el remitent és legítim. D’aquesta manera, protegim les nostres dades i la banca digital.
+<br><br><b>Ramsomware:</b>És un tipus de programari maliciós que bloqueja i xifra les teves dades i demana un pagament per tal de recuperar la informació. El dispositiu s’infecta i bloqueja totes les teves dades; per tant, el programa té el control total de la informació i, si no pagues, pot fer que la perdis completament. Igualment, pagant no sempre recuperes totes les dades; per tant, sigui com sigui, és molt perillós, ja que el programa es quedarà amb la teva informació, la qual pot ser venuda i posteriorment utilitzada amb conseqüències com la pèrdua de la banca digital, compres malicioses o suplantació d’identitat.
+<br><br><b>Com prevenir-lo</b>
+En aquest cas, es recomana sempre fer una còpia de seguretat de les teves dades i mai pagar el rescat, ja que comportaria una doble pèrdua. Igualment, s’hauria de contactar amb el banc després de l’atac, ja que el sistema de seguretat del banc és l’opció amb més probabilitats de recuperar la teva banca digital sense pèrdues. Per prevenir-lo, simplement cal no entrar a llocs no segurs ni obrir correus no reconeguts.
+La ciberseguretat en general és molt important, ja que hi ha milions d’amenaces a les xarxes que no només poden afectar les nostres dades, sinó que també poden tenir un gran impacte en la nostra economia, la qual es considera la part més fràgil. De totes maneres, totes aquestes amenaces es poden evitar fàcilment amb bones pràctiques, així que és important tenir consciència dels perills digitals que hi ha i saber com prevenir-los per garantir la nostra seguretat i la de la nostra banca digital.
+<br><br><b>Casos reals de ciberatacs a bancs</b>
+<br><br><b>Atac al Banco Santander</b>
+<br><br>L’any 2024, el Banco Santander va informar d’un ciberatac que implicava dades de clients i empleats d’Espanya, Xile i l’Uruguai.
+Segons la informació que va oferir el banc, els atacants no van accedir al sistema central, sinó a una base de dades gestionada per un proveïdor extern. Aquest fet mostra el risc que comporta la participació de tercers en la seguretat de la informació.
+L’atac es va produir a través d’un sistema extern que emmagatzemava la informació dels clients i dels empleats, ja que la vulnerabilitat no es trobava al sistema principal, sinó en la seva infraestructura associada.
+Aquest atac va afectar únicament les dades personals bàsiques de les persones, com ara els noms i cognoms, el DNI, les dades de contacte i altres informacions similars. El banc va especificar que no estaven compromeses les contrasenyes, les claus d’accés ni les dades de les transaccions, fet que donava a entendre que una pèrdua monetària directa no era possible.
+Tot i això, el banc va informar les persones afectades, ja que la filtració d’aquesta informació podria ser utilitzada maliciosament per cometre fraus. Per aquest motiu, l’entitat va reforçar la seva protecció contra el frau.
+<br><br><b>Bangladesh Bank</b>
+<br><br>L’any 2016, uns hackers van aconseguir superar la seguretat del Bangladesh Bank utilitzant la xarxa SWIFT per enviar ordres de transferència a un banc de Nova York.
+Van aconseguir sostreure un total de 81 milions de dòlars. Ho van fer infectant la xarxa interna amb malware i robant les credencials del sistema SWIFT. A més, els atacants van dedicar un gran esforç a esborrar registres per evitar-ne la detecció.
+El que va fer saltar l’alerta va ser un error ortogràfic, que va despertar les sospites de les autoritats i va impedir que es completés tot el robatori.
+Tot això va comportar una gran pèrdua de confiança i va obligar a fer una revisió global del sistema de seguretat de SWIFT. Aquest cas és una prova clara que una fallada en la seguretat interna pot provocar grans pèrdues.
+<br><br><b>Capital One</b>
+<br><br>L’any 2019, Capital One, una de les entitats financeres més grans dels Estats Units, va patir una de les filtracions de dades més importants de la història, en la qual estaven implicades més de 100 milions de persones entre els Estats Units i el Canadà.
+El ciberatac es va produir a causa d’una mala configuració del tallafoc al núvol.
+L’atacant va aprofitar aquesta vulnerabilitat per accedir a un servidor d’Amazon Web Services i extreure la informació.
+La informació filtrada era especialment sensible, ja que contenia números de la seguretat social, comptes bancaris i dades personals. A més del dany reputacional, Capital One va haver d’assumir grans costos legals i de compensació als clients, demostrant que la seguretat al núvol és tan important com la seguretat d’altres servidors.
+<br><br><b>Ciberseguretat en criptomonedes i tecnologia blockchain</b>
+<br><br>En els últims anys, les criptomonedes han tingut una presència molt important en el món financer i, en tractar-se d’una moneda digital, la ciberseguretat també hi està directament implicada. Monedes com el Bitcoin o l’Ethereum, entre altres divises digitals, funcionen amb un sistema anomenat blockchain, un sistema descentralitzat que permet fer transaccions de manera segura i transparent.
+La seva relació amb la ciberseguretat és molt estreta, ja que la protecció dels actius digitals depèn directament de la criptografia i dels sistemes de validació.
+<br><br><b>Què és el blockchain?</b>
+<br><br>És un sistema d’emmagatzematge de dades que registra, per blocs, les transaccions que es realitzen. Cada bloc queda enllaçat amb l’anterior i amb el següent, formant així una mena de cadena que no es pot alterar fàcilment gràcies a la criptografia. A més, està validat de manera descentralitzada a través d’un protocol comú. D’aquesta manera, la informació viatja de forma segura i és més fàcil de localitzar i verificar.
+Aquesta xarxa treballa d’una manera diferent de les altres, ja que no és una xarxa centralitzada i, per tant, no disposa d’un únic responsable. En lloc d’això, cada entitat que pertany a la xarxa té una còpia exacta de la informació, igual que la resta de participants, fet que converteix totes les entitats en responsables de la gestió de la xarxa.
+Per entendre de quina manera estan relacionades la ciberseguretat i el blockchain, cal comprendre totes les parts implicades. En aquest cas, aquestes entitats són anomenades criptoactius, els quals representen un valor o un dret que pot ser transferit i emmagatzemat electrònicament; per tant, es tracta d’un tipus de valor digital.
+L’ús del blockchain garanteix la seguretat, la transparència i la descentralització. Una representació clara d’això són les monedes digitals, que permeten noves formes d’inversió i transaccions sense intermediaris.
+El sistema blockchain és bastant eficient i segur, però també presenta algunes limitacions que poden deteriorar-ne el funcionament. Per exemple, com més gran sigui la xarxa, més lenta pot arribar a ser i més costós serà mantenir-la. D’altra banda, el fet que no hi haja un únic responsable pot representar un problema per a l’adopció generalitzada i per a la regulació legal de la xarxa.
+Algunes blockchains molt utilitzades, com la de Bitcoin, són xarxes molt grans i, per tant, tenen un alt consum d’energia. Això es deu al procés de mineria, que requereix una gran quantitat de recursos computacionals.
+En conclusió, el blockchain és una tecnologia amb molt potencial per revolucionar les finances, però també comporta dificultats que s’han de tenir en compte a l’hora de treballar amb aquesta xarxa. Tot i això, s’espera que en el futur pugui tenir un paper encara més important.
+<br><br><b>Principals riscos de la ciberseguretat en criptomonedes</b>
+<br><br>Les criptomonedes han revolucionat el món financer digital gràcies a la tecnologia blockchain i a la descentralització. Tot i això, aquest entorn presenta importants riscos de ciberseguretat que poden causar grans pèrdues econòmiques.
+A diferència de la banca tradicional, moltes de les transaccions amb criptomonedes són irreversibles, i això fa encara més important la ciberseguretat en aquest àmbit.
+Un dels riscos més importants és el robatori de claus privades, ja que aquestes claus representen l’accés directe als teus actius digitals. Per tant, si un atacant les obté, podria fer una transferència immediata dels fons. Per aquest motiu, és recomanable utilitzar hardware wallets, ja que ofereixen un nivell de protecció més elevat.
+En aquest context, podem distingir dos tipus principals de sistemes de custòdia o wallets: el sistema CEX i el sistema DEX.
+Les diferències entre aquests sistemes són significatives. En el cas del CEX (Centralized Exchange), el que es fa és dipositar els teus actius en una mena de compte gestionat per una empresa, similar a un banc. Aquesta entitat administra, guarda els teus actius i controla els moviments que realitzes, tot i que tu pots comprar o vendre els actius disponibles en aquest compte.
+D’altra banda, el sistema DEX (Decentralized Exchange) funciona d’una manera diferent i ofereix diversos avantatges, tant en gestió com en seguretat. En aquest sistema, tu mateix ets el responsable de custodiar els teus actius. Només tu saps què fas amb ells i controles completament la compra i la venda.
+Precisament per aquesta raó, el sistema DEX és considerat més segur en molts casos. Quan treballes amb criptomonedes, l’accés als actius depèn de claus d’accés que, normalment, només té la persona propietària.
+Quan diposites els actius en un compte que opera amb sistema CEX, les claus ja no són exclusivament teves, sinó que també depenen de l’empresa que les administra. Per tant, la teva seguretat queda vinculada directament al nivell de ciberseguretat de l’empresa.
+En canvi, en un sistema DEX això no passa, ja que, en ser-ne tu el propietari, gestiones directament la teva seguretat. Només tu tens les claus, i aquest sistema et permet, en molts casos, conservar-les de manera offline, fet que les fa menys vulnerables als atacs cibernètics.
+Per contra, el sistema CEX, en estar sempre connectat i operatiu, està constantment exposat a possibles ciberatacs.
+En conclusió, en el sistema CEX deixes els teus actius en mans de l’empresa que els gestiona, mentre que en el sistema DEX els gestiones tu mateix. Això implica que assumeixes tota la responsabilitat, ja que el que realment estàs custodiant són les claus d’accés. Si, d’alguna manera, perds aquestes claus, significarà la pèrdua dels teus actius sense cap manera de recuperar-los.
+<p>
+   </div>
+  </section>
+</main>
+
+<!-- PÁGINA 3 -->
+<main id="pagina-Part Practica" class="pagina">
+  <section>
+    <h2>Part Practica</h2>
+    <div class="bloc">
+    
+      <p><b>Introduccio</b>
+
+<br><br>En l’entron de la societat actual la mayoria de transsacions bancaries es realitzen el linea i encara que aquesta part ah portat grans beneficis tambe a a incrementat l’exposicio de riscos relacionants am le frau digital per aquesta mateixa rao resulta important actuar i adoptar medides de seguretat que puguin combatir en contra d’aquestos.
+
+El frau digital abarca moltes parts que poden afectar tant  aindividus com a organitzacions aixis que no nomes es important saber de la seva existencia si no que tambe hauriem de aprendre a com prevenir-los.
+
+En aquesta part practica, s’estudiaran aquetos tipos de frauds i s’entregara diferents estrategis i eines orientades a identificar posibles frauds digitals i aplicar les medides de seguretat necesaries. Per tant, aquesta part es dedicara totalment a la prevencio contra qualsevol programa malicios que pugui afectar a les dades personals.
+
+<br><br><b>Anàlisi de Fraus Digitals: Riscos i Mesures de Protecció</b>
+<br><br><b>Ransomware</b>
+<br><br>La prevenció del ransomware es basa en la defensa en profunditat, que combina múltiples capes de seguretat per prevenir la infecció i, en cas que es produeixi, reduir-ne l’impacte.
+<br><br>Des d’un punt de vista tècnic, una de les coses més importants seria la gestió de vulnerabilitats, la qual implica gestionar el teu dispositiu amb patch management, el qual s’encarrega de mantenir el teu dispositiu actualitzat en tot moment i, a més, gestiona tot el procés.
+<br><br>Per una altra part, aquest sistema limita els privilegis dels usuaris, de manera que, en cas d’infecció, els processos maliciosos que es duen a terme no escalin a sistemes amb privilegis.
+<br><br>A nivell dels dispositius, existeixen sistemes que s’anomenen XDR i EDR, els quals actuen com un antivirus, però no ho són exactament, ja que fan més que un antivirus. Aquests programes es dediquen a analitzar tots els comportaments i, d’aquesta manera, quan detecten un comportament sospitós, el bloquegen directament. També gestionen el teu dispositiu esborrant arxius maliciosos, entre altres coses.
+<br><br>En aquest apartat, el correu electrònic juga un gran paper, ja que la majoria d’infeccions d’aquest virus estan fetes gràcies al phishing. Per aquesta raó, hi ha molts programes dedicats a la inspecció d’arxius desconeguts, fent així que, en cas que hi hagi algun arxiu maliciós en algun lloc, en aquest cas en el correu, sigui capaç de detectar-lo a temps per poder descartar-lo.
+<br><br><b>Phishing</b>
+<br><br>El phishing tracta principalment de la suplantació d’identitat i, realment, és un dels fraus més perillosos que hi ha, no precisament per l’explosió que pot causar, sinó perquè és un mètode de frau que pot conduir a altres fraus. Realment, encara que sigui ben gestionat, el gran problema del phishing és el factor humà, ja que les errades dels humans són el que fa que aquest frau sigui perillós, perquè no és una cosa que es pugui programar.
+<br><br>Els ciberdelinqüents s’aprofiten d’aquest factor i suplanten la identitat del teu banc, per exemple, entre altres entitats, per fer-se amb les teves claus i informació delicada a través d’uns enllaços o arxius.
+<br><br>Habitualment, el contingut inclou enllaços maliciosos que redirigeixen a pàgines web falsificades però visualment idèntiques a les originals, on l’usuari introdueix les seves dades sense saber que estan sent capturades pels atacants. En altres casos, pot incloure fitxers adjunts infectats que executen malware en obrir-se.
+<br><br>Sempre que sigui possible, cal gestionar els problemes financers a les oficines del teu banc i, en cas que la tramitació hagi de ser en línia, assegurar-se sempre que la pàgina és oficial i que el remitent és legítim. D’aquesta manera, protegim les nostres dades i la banca digital.
+<br><br>Per tant, aquest és un dels fraus més perillosos, però la millor manera de prevenir-lo seria no obrir enllaços sospitosos o arxius i, si detectes algun intent de phishing, el millor és denunciar la direcció de correu. Això pot ajudar a evitar, en conjunt, possibles estafes futures.
+<br><br><b>Spyware</b>
+<br><br>L’spyware es caracteritza per ser un frau bastant silenciós, ja que modifica el teu sistema operatiu per mantenir presència en el teu dispositiu. D’aquesta manera, l’atacant pot veure tota la teva activitat al dispositiu i pot recollir informació valuosa de l’usuari i, normalment, es fa amb finalitats de robatori de dades o suplantació d’identitat.
+<br><br>Aquest tipus de malware utilitza tècniques d’exfiltració de dades, enviant la informació recopilada a servidors remots controlats pels atacants, sovint mitjançant canals xifrats per dificultar la detecció per part dels sistemes de seguretat. A més, pot combinar-se amb altres tipus de malware, com adware, per augmentar la seva eficàcia i persistència dins del sistema.
+<br><br>Per evitar aquest tipus de frau digital, a part de la teoria bàsica, hi ha uns sistemes anomenats EDR i EPP, els quals es dediquen a la seguretat del teu dispositiu i són perfectes per a aquest cas, ja que l’EPP està dissenyat com un antivirus normal: busca i bloqueja les amenaces. En canvi, el sistema EDR és molt més complex, ja que es dedica a buscar constantment per tot el programari i detecta moviments sospitosos dintre d’ell. D’aquesta manera, quan detecta el sistema maliciós, l’analitza, l’investiga i finalment el neutralitza en temps real. És un sistema bastant modern i garanteix la protecció completa d’un cicle d’atac.
+<br><br>Finalment, la monitorització del trànsit de xarxa mitjançant sistemes SIEM o eines d’anàlisi permet detectar exfiltració de dades cap a dominis sospitosos. Un SIEM (Security Information and Event Management) és una plataforma de ciberseguretat que s’encarrega de recopilar, centralitzar, correlacionar i analitzar molts registres i esdeveniments de seguretat procedents de diferents sistemes d’una organització, com servidors, dispositius de xarxa, aplicacions, antivirus, EDR, firewalls i serveis al núvol. Així que, tècnicament, aquesta eina es dedica a recopilar sistemes de seguretat i els fa servir per fer un anàlisi massiu; d’aquesta manera, la detecció dels malwares és més eficient.
+<br><br>Per als sistemes menys complexos, el més recomanable és filtrar el teu navegador, ja que, segons un gran nombre d’estudis, la majoria d’aquests problemes arriben d’enllaços maliciosos que acaben en una pàgina infectada. En filtrar el contingut i reforçar la seguretat del teu navegador, el malware té una taxa d’èxit molt més baixa i és un mètode preventiu no tan complicat i molt eficaç.
+<br><br><b>Smishing</b>
+<br><br>L’smishing és paregut al ransomware la diferència és que en aquesta pràctica el ciberdelinqüent només intercepta i roba no bloqueja res per tant és un mètode menys agressiu però igual de perillós ja que si la informació robada és vital el ciberdelinqüent podrà posar algun càrrec econòmic perquè l’usuari pugui recuperar les seves dades.
+<br><br><b>Problemes en aquests casos:</b>
+<br><br>En general en aquests casos el comportament del ciberdelinqüent és robar la informació per aconseguir un benefici econòmic. Per una part no és recomanable pagar-lo ja que la majoria de persones que tenen informació delicada o confidencial tenen còpies de seguretat però de no ser el cas s’ha de saber que hi ha probabilitats que la informació retornada pot no ser igual que la inicial ja que pot patir danys en el procés o inclús arruïnar-se per complet.
+<br><br><b>La via:</b>
+<br><br>La via per excel·lència d’aquest atac és SMS ja que és una via de fàcil accés i a més no té restriccions de missatge d’aquesta manera el que fan els ciberdelinqüents és que t’inviten a trucar a un número de tarifació o et passen un enllaç a una web maliciosa amb un pretext de suplantació.
+<br><br>Per prevenir aquests tipus d’atacs la recomanació més simple és en cas de rebre invitacions a trucades o directament rebre-les si el número és sospitós directament no contestar-los ja que de fer-ho podria suposar l’inici d’aquest problema. Per altra part en la via SMS habitualment sol ser una suplantació així que en cas de conèixer l’empresa, persona, servei,... intentar fer un contacte presencial amb aquests. En cas de no poder fer-ho assegurar-se de que tots els números i noms són legítims o buscar algun tipus d’atenció al client per corroborar la informació obtinguda actual.
+  </p>
+  </div>
+  </section>
+</main>
+<!-- PÁGINA 4 -->
+<main id="pagina-Conclusions" class="pagina">
+  <section>
+    <h2>Conclusions</h2>
+    <div class="bloc">
+      <p>En conclusió, aquest treball m’ha permès entendre amb més profunditat la gran importància que té la ciberseguretat dins del món financer actual.
+      <br>He pogut comprovar que la protecció de les dades bancàries i de les transaccions digitals és un element essencial per garantir el funcionament segur de l’economia actual.
+     <br><br>Els bancs i les entitats financeres utilitzen sistemes molt avançats, com ara el xifratge de dades, els certificats digitals, els tallafocs, els sistemes IDS/IPS i protocols com el TLS 1.2 i el TLS 1.3. Són sistemes que ajuden a protegir les dades dels usuaris de possibles ciberatacs.
+
+     <br><br>Igualment, amb aquest estudi també he descobert que, encara que hi hagi moltes prevencions de seguretat, cap sistema és infal·lible. Per això, la ciberseguretat està sempre destinada a millorar, ja que qualsevol error tècnic o humà podria comportar conseqüències greus; inclús tercers podrien arribar a cometre aquests mateixos errors a causa de la seva vulnerabilitat.
+
+     <br><br>Per altra banda, aquest treball m’ha ajudat a entendre que la ciberseguretat no depèn únicament dels bancs, sinó també dels mateixos usuaris.
+
+     <br><br>Les bones pràctiques digitals, com evitar enllaços sospitosos, mantenir els dispositius actualitzats o protegir correctament les dades personals, són accions essencials per reduir els fraus digitals.
+
+     <br><br>Per tant, puc concloure que la ciberseguretat financera és un sistema molt refinat i molt desenvolupat i, en general, és segur, però necessita una evolució constant per poder adaptar-se a les noves amenaces que poden aparèixer, ja que, encara que la ciberseguretat es desenvolupi, les amenaces també sorgeixen, i això significa nous reptes per superar.
+
+     <br><br>La confiança dels usuaris, finalment, depèn de la seguretat que la banca digital pugui oferir.
+
+     <br><br>Finalment, considero que aquest treball m’ha ajudat a ampliar el meu coneixement sobre la ciberseguretat i les finances i que, així com m’ho ha aportat a mi mateix, aquest treball pot col·laborar en l’educació per demostrar que la importància que té la seguretat és bastant alta i que afecta directament la vida quotidiana de les persones.
+<p>
+   </div>
+  </section>
+</main>
+  
+<footer>
+  <p>© 2026</p>
+</footer>
+
+<script>
+function mostrarPagina(id){
+  document.querySelectorAll('.pagina').forEach(p=>{
+    p.classList.remove('activa');
+  });
+
+  document.getElementById('pagina-'+id).classList.add('activa');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
